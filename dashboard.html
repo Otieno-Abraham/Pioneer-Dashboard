@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See how I run operations: a sample dashboard | Abraham Otieno</title>
+<meta name="description" content="See how Abraham Otieno tracks owners, deadlines, risks and decisions in a sample company with invented data, and read what he handles as Chief of Staff at Pioneer Outsourcing BPO.">
+<meta name="author" content="Abraham Otieno">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="preload" href="assets/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></symbol><symbol id="i-report" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol><symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></symbol><symbol id="i-headset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></symbol><symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol><symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7"/></symbol><symbol id="i-ask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol><symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol><symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol><symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.200A2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.500A2.500 2.500 0 0 1 6.500 17H20"/><path d="M6.500 2H20v20H6.500A2.500 2.500 0 0 1 4 19.500v-15A2.500 2.500 0 0 1 6.500 2z"/></symbol><symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></symbol></svg>
+<a class="skip" href="#main">Skip to the dashboard</a>
+<header class="top wrap">
+  <a href="https://abrahamotieno.com/" aria-label="Abraham Otieno, home"><img src="assets/logo.svg" alt="Abraham Otieno" height="40"></a>
+  <a class="back" href="https://abrahamotieno.com/portfolio/">Back to portfolio</a>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="intro wrap">
+    <h1>Five questions a CEO asks every week, answered on screen</h1>
+    <p>This is how I track owners, deadlines, risks and decisions. Choose a question to open its screen, then click around.</p>
+  </section>
+  <section class="wrap" aria-label="Sample company workspace">
+    <p class="label"><strong>Demonstration.</strong> The company and every figure are invented. This isn't Pioneer's data or any client's.</p>
+    <noscript><p class="label">The sample needs JavaScript. My work at Pioneer is further down the page.</p></noscript>
+    <div class="screen">
+      <nav class="side" id="questions" aria-label="Questions"><div class="stick"><p class="co"><b>Sample Support Company</b><span>Thursday, week 5</span></p><a href="#operations" id="tab-operations"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg><span><b>What's late, and who owns it?</b><small>Operations</small></span></a><a href="#reports" id="tab-reports"><svg class="i" aria-hidden="true"><use href="#i-report"/></svg><span><b>What do I need to decide?</b><small>Reports and decisions</small></span></a><a href="#documents" id="tab-documents"><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg><span><b>Where is the right version?</b><small>Documents</small></span></a><a href="#support" id="tab-support"><svg class="i" aria-hidden="true"><use href="#i-headset"/></svg><span><b>Can the team keep its promises?</b><small>Support team</small></span></a><a href="#rollout" id="tab-rollout"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg><span><b>Will the new system go live on time?</b><small>System rollout</small></span></a></div></nav>
+      <div class="views">
+<section class="view" id="operations" aria-labelledby="h-op"><header><a class="toq" href="#questions"><svg class="i" aria-hidden="true"><use href="#i-up"/></svg>All five questions</a><h2 id="h-op" tabindex="-1">What's late, and who owns it?</h2><div class="seg" role="group" aria-label="Team" id="teams"></div></header>
+ <ul class="tiles">
+  <li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><b id="t-pct"></b><span>answered in time this week</span></li><li><svg class="i" aria-hidden="true"><use href="#i-flag"/></svg><b id="t-late"></b><span>late tasks</span></li><li><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg><b id="t-esc"></b><span>open escalations</span></li><li><svg class="i" aria-hidden="true"><use href="#i-ask"/></svg><b id="t-dec"></b><span>decisions waiting</span></li></ul>
+ <div class="split"><div class="cell"><h3>Answered within target time, by day</h3><p class="sub" id="trendnote"></p><div id="trend" class="trend"></div><details><summary>See the figures</summary><div id="trendtable"></div></details></div>
+ <div class="cell"><h3>Each team against its goal</h3><p class="sub">This week. The mark shows the 90% goal.</p><ul class="meters" id="meters"></ul></div></div>
+ <div class="cell"><h3>Projects</h3><p class="sub">Eight-week view. The line is today.</p><div class="gantt" id="gantt"></div></div>
+ <div class="split wide"><div class="cell"><div class="cellhead"><h3>Tasks and owners</h3><div class="seg small" role="group" aria-label="Tasks shown" id="taskfilter"></div></div><ul class="rows" id="tasks"></ul></div>
+ <div class="cell"><h3>Escalations</h3><ul class="rows" id="escalations"></ul></div></div>
+ <p class="how"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><strong>How I run it.</strong> Every commitment is tracked and every owner is named.</span></p></section>
+
+<section class="view" id="reports" aria-labelledby="h-re"><header><a class="toq" href="#questions"><svg class="i" aria-hidden="true"><use href="#i-up"/></svg>All five questions</a><h2 id="h-re" tabindex="-1">What do I need to decide?</h2></header>
+ <div class="split"><div class="cell tint"><h3>Waiting for the CEO <span class="count" id="dcount"></span></h3><ul class="rows" id="decisions"></ul></div>
+ <div class="cell"><h3>Decision log</h3><ul class="rows log" id="log" aria-live="polite"></ul></div></div>
+ <div class="split wide"><article class="cell paper"><h3>Weekly report</h3><p class="sub">Week 5 so far. Goes out on Monday.</p>
+  <h4>In short</h4><p id="summary" aria-live="polite"></p><h4>Going well</h4><ul class="dots"><li>Voice and back office are both above goal.</li><li>The new refund SOP is approved and in use.</li></ul><h4>Needs attention</h4><ul class="dots"><li>Chat and email is below goal. Six new agents finish training next week.</li><li>Client B had long waits on Monday evening. The client was told on Tuesday, and the voice lead follows up today.</li></ul><h4>Next week</h4><ul class="dots"><li>Finish testing the new help desk.</li><li id="nextshift"></li></ul></article>
+ <div class="cell"><h3>Risk register</h3><p class="sub">Top right needs action first.</p><div class="matrix" id="matrix"></div><ul class="rows" id="risks"></ul></div></div>
+ <div class="split three"><div class="cell"><h3><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>Before the meeting</h3><ul class="dots"><li>Agenda agreed with the CEO</li><li>Pack sent 24 hours ahead</li><li>Each item marked: decide, discuss or note</li></ul></div><div class="cell"><h3><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>Client update</h3><p id="clientmsg"></p><p class="sub">Sample message to Client B</p></div><div class="cell"><h3><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>After the meeting</h3><ul class="dots"><li>Decisions go in the log the same day</li><li>Each action gets an owner and a date</li><li>Open actions start the next agenda</li></ul></div></div>
+ <p class="how"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><strong>How I run it.</strong> Decisions are logged, prep arrives 24 hours ahead, and each summary is ready to decide on.</span></p></section>
+
+<section class="view" id="documents" aria-labelledby="h-do"><header><a class="toq" href="#questions"><svg class="i" aria-hidden="true"><use href="#i-up"/></svg>All five questions</a><h2 id="h-do" tabindex="-1">Where is the right version?</h2><label class="find"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><span class="vh">Search documents</span><input type="search" id="docsearch" placeholder="Search documents" autocomplete="off"></label></header>
+ <div class="explorer"><div class="folders seg" role="group" aria-label="Folders" id="folders"></div><ul class="files" id="files"></ul><div class="detail" id="detail" aria-live="polite"></div></div>
+ <div class="cell"><h3>Who can open what</h3><div class="scroll"><table class="access"><thead><tr><th scope="col">Folder</th><th scope="col">CEO</th><th scope="col">Operations</th><th scope="col">Team leads</th><th scope="col">Agents</th><th scope="col">HR lead</th></tr></thead><tbody><tr><td>Policies</td><td>Approves</td><td>Reads</td><td>Reads</td><td>Reads</td><td>Edits</td></tr><tr><td>SOPs</td><td>Approves</td><td>Approves</td><td>Edits</td><td>Reads</td><td>Reads</td></tr><tr><td>Client files</td><td>Approves</td><td>Approves</td><td>Edits</td><td>No access</td><td>No access</td></tr><tr><td>People</td><td>Reads</td><td>Approves</td><td>No access</td><td>No access</td><td>Edits</td></tr></tbody></table></div></div>
+ <div class="cell"><h3>How a document gets approved</h3><ol class="steps"><li><b>Draft</b>Owner writes it</li><li><b>Review</b>A second person checks it</li><li><b>Approve</b>The named approver signs off</li><li><b>Publish</b>New version replaces the old one</li><li><b>Review date</b>Owner checks it again</li></ol></div>
+ <p class="how"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><strong>How I run it.</strong> I set up version control, access by role and an audit trail, so there is one version to use and a record behind it.</span></p></section>
+
+<section class="view" id="support" aria-labelledby="h-su"><header><a class="toq" href="#questions"><svg class="i" aria-hidden="true"><use href="#i-up"/></svg>All five questions</a><h2 id="h-su" tabindex="-1">Can the team keep its promises?</h2></header>
+ <div class="cell"><h3>New agent path</h3><p class="sub">An agent moves on after passing the check, not after a number of days.</p><ol class="path"><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><b>Join</b>Accounts, access and team rules<em>Check: can sign in to every tool</em></li><li><svg class="i" aria-hidden="true"><use href="#i-book"/></svg><b>Learn</b>SOPs, product and sample cases<em>Check: 80% on the SOP quiz</em></li><li><svg class="i" aria-hidden="true"><use href="#i-headset"/></svg><b>Practice</b>Live work beside a senior agent<em>Check: 10 cases reviewed</em></li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><b>Work alone</b>Full queue, weekly feedback<em>Check: meets goal two weeks running</em></li></ol></div>
+ <div class="split wide"><div class="cell"><h3>What we promise customers</h3><div class="scroll"><table><thead><tr><th scope="col">Channel</th><th scope="col">First answer</th><th scope="col">Solved</th><th scope="col">If it's late</th></tr></thead><tbody><tr><td><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Voice</td><td>1 minute</td><td>Same call</td><td>Team lead steps in</td></tr><tr><td><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>Chat</td><td>5 minutes</td><td>Same day</td><td>Moves to a free agent</td></tr><tr><td><svg class="i" aria-hidden="true"><use href="#i-report"/></svg>Email</td><td>4 hours</td><td>2 days</td><td>Team lead is alerted</td></tr><tr><td><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg>Back office</td><td>Same day</td><td>3 days</td><td>On the daily list</td></tr></tbody></table></div></div>
+ <div class="cell"><h3>When something goes wrong</h3><ol class="ladder"><li><b>Agent</b>Tries the SOP first</li><li><b>Team lead</b>Within 30 minutes</li><li><b>Operations</b>Within 2 hours, client told</li><li><b>CEO</b>Same day, with a recommendation</li></ol></div></div>
+ <div class="split"><div class="cell paper"><h3>Sample SOP: refund request</h3><p class="sub">Version 3. Owner: back office lead</p><ol class="nums"><li>Find the order and confirm who is asking.</li><li>Check the refund rules. If it's outside them, ask the team lead.</li><li>Issue the refund once and note the reference on the case.</li><li>Tell the customer the amount and the date.</li><li>Close the case only after the refund shows as sent.</li></ol></div>
+ <div class="cell"><h3>Quality checks this week</h3><p class="sub">Cases passed out of cases checked</p><ul class="meters" id="quality"></ul></div></div>
+ <p class="how"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><strong>How I run it.</strong> Response times have targets, and processes are written down so the team can follow them.</span></p></section>
+
+<section class="view" id="rollout" aria-labelledby="h-ro"><header><a class="toq" href="#questions"><svg class="i" aria-hidden="true"><use href="#i-up"/></svg>All five questions</a><h2 id="h-ro" tabindex="-1">Will the new system go live on time?</h2></header>
+ <div class="cell"><h3>Moving to a new help desk</h3><p class="answer">Yes, week 8 is on track if the two open checks close and all 30 agents finish training. Operations makes the go-live call in week 7.</p><p class="sub">Week 5 of 8. Choose a stage to see the work behind it.</p><div class="stages" role="group" aria-label="Stages" id="stages"></div><div class="stage" id="stage" aria-live="polite"></div></div>
+ <div class="split"><div class="cell"><h3>Ready to go live?</h3><ul class="meters" id="ready"></ul></div>
+ <div class="cell"><h3><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Access register</h3><div class="scroll"><table><thead><tr><th scope="col">Role</th><th scope="col">People</th><th scope="col">Can do</th></tr></thead><tbody><tr><td>Administrator</td><td>2</td><td>Settings and users</td></tr><tr><td>Team lead</td><td>3</td><td>Queues and reports</td></tr><tr><td>Agent</td><td>30</td><td>Own cases</td></tr><tr><td>Client viewer</td><td>3</td><td>Own reports only</td></tr></tbody></table></div><p class="sub">Leavers lose access the same day.</p></div></div>
+ <p class="how"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><strong>How I run it.</strong> I plan it, build it and check it on the live system before calling it done.</span></p></section>
+</div>
+    </div>
+  </section>
+  <section class="pioneer">
+    <div class="wrap pgrid">
+      <div class="who">
+        <img src="abu.jpg" alt="Abraham Otieno" width="112" height="112" loading="lazy">
+        <h2>My work at Pioneer Outsourcing BPO</h2>
+        <p>Pioneer is a Nairobi company that runs call center and back-office teams for clients in the US, the UK and Europe. I joined when it was still an idea and worked beside the CEO as it grew.</p>
+        <ol class="roles">
+          <li><strong>Chief of Staff</strong> April 2026 to now</li>
+          <li><strong>Executive Partner to the CEO</strong> January 2022 to March 2026</li>
+        </ol>
+        <p class="facts"><strong>80%</strong> cut in team response time. <strong>200+</strong> agents onboarded. <strong>15+</strong> client projects delivered.</p>
+      </div>
+      <dl class="work">
+        <div><dt><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg>Dashboards</dt><dd>Response times, agent productivity and weekly KPIs on one live view. It replaced four spreadsheets.</dd></div>
+        <div><dt><svg class="i" aria-hidden="true"><use href="#i-users"/></svg>Onboarding</dt><dd>I wrote the training material and SOPs that new agents learn from.</dd></div>
+        <div><dt><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg>Systems</dt><dd>I led the setup of the CRM, phone system, workforce management, training portal and quality checks.</dd></div>
+        <div><dt><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>Board and leadership meetings</dt><dd>I set the agenda with the CEO, prepare the pack, take the minutes and keep the decision log.</dd></div>
+        <div><dt><svg class="i" aria-hidden="true"><use href="#i-flag"/></svg>Partnerships</dt><dd>More than ten, from first contact through NDA and contract to regular follow-up. The work has included partnership talks with a payments company and contract discussions with a forex company.</dd></div>
+        <div><dt><svg class="i" aria-hidden="true"><use href="#i-report"/></svg>New business</dt><dd>Proposals and quotations for contact center work, with the seats, hours, service levels and pilot set out.</dd></div>
+        <div><dt><svg class="i" aria-hidden="true"><use href="#i-search"/></svg>Website and brand</dt><dd>I coordinated the company's new website, which shipped in three weeks.</dd></div>
+      </dl>
+      <p class="private">Some company names and all internal reports are left out for confidentiality. I can explain the method on a call.</p>
+    </div>
+  </section>
+
+  <section class="close wrap">
+    <h2>Want your team's work on one screen?</h2>
+    <p>On a free 30-minute call we'll look at what you're chasing by hand today.</p>
+    <p class="cta"><a class="btn" href="https://abrahamotieno.com/booking/">Request a call</a> <a href="https://abrahamotieno.com/case-studies/epena-law-operations-dashboard/">Read a dashboard case study</a></p>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>Abraham Otieno, Nairobi, Kenya</p>
+  <p><a href="mailto:hello@abrahamotieno.com">hello@abrahamotieno.com</a> <a href="https://wa.me/254757272468">WhatsApp</a> <a href="https://linkedin.com/in/abraham-otieno-665678317">LinkedIn</a></p>
+</div></footer>
+<script src="dashboard.js"></script>
+</body>
+</html>
